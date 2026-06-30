@@ -1,0 +1,152 @@
+1. Ao utilizar o comando SELECT, o que o caractere asterisco (*) representa na consulta (ex:
+SELECT * FROM Clientes)?
+( ) A) Multiplicar todos os valores numéricos da tabela.
+( ) B) Selecionar todas as colunas disponíveis na tabela.
+( ) C) Buscar apenas as linhas que contêm valores vazios.
+( ) D) Apagar todo o conteúdo da tabela de forma irreversível.
+
+2. Qual cláusula é utilizada junto com o comando SELECT para organizar o resultado da consulta
+em ordem alfabética ou numérica?
+( ) A) GROUP BY
+( ) B) SORT LIST
+( ) C) ORDER BY
+( ) D) ALIGN
+
+3. Na definição das colunas de uma tabela, o que o termo 'VARCHAR' representa?
+( ) A) Um tipo de dado numérico para valores monetários.
+( ) B) Um tipo de dado para armazenar textos (caracteres) com tamanho variável.
+( ) C) Uma variável que armazena datas e horas.
+( ) D) Um comando especial para criar variáveis no banco.
+
+Página 1 de 6
+
+4. O que o valor especial 'NULL' indica quando presente em um campo de uma tabela do banco
+de dados?
+( ) A) Indica a ausência total de um valor, ou seja, um dado desconhecido ou não preenchido.
+( ) B) Indica que o campo contém o número zero (0).
+( ) C) Indica que o dado está corrompido e precisa ser deletado.
+( ) D) Indica que a coluna é a Chave Primária da tabela.
+
+5. Se precisarmos filtrar dados no SELECT exigindo que DUAS condições sejam verdadeiras ao
+mesmo tempo (ex: Clientes de 'São Paulo' E maiores de 18 anos), qual operador lógico usamos
+no WHERE?
+( ) A) OR
+( ) B) BOTH
+( ) C) AND
+( ) D) PLUS
+
+6. Qual é a finalidade principal do comando ALTER TABLE em bancos de dados SQL?
+( ) A) Modificar os dados (linhas) que já foram inseridos.
+( ) B) Alterar a estrutura de uma tabela existente, como adicionar, modificar ou remover colunas.
+( ) C) Renomear o banco de dados inteiro.
+( ) D) Trocar uma tabela de um banco de dados para outro.
+
+7. Se houver vários clientes com o mesmo 'Nome' registrados em uma tabela e quisermos listar
+apenas os nomes únicos (sem repetição), qual palavra-chave usamos logo após o SELECT?
+( ) A) UNIQUE
+( ) B) SINGLE
+( ) C) DISTINCT
+( ) D) ONLY
+
+Página 2 de 6
+
+8. Qual das alternativas define corretamente a diferença crítica entre os comandos DROP TABLE
+e DELETE?
+( ) A) DROP TABLE apaga apenas os dados da tabela, enquanto DELETE apaga a estrutura da tabela.
+( ) B) DELETE remove as linhas (dados) permitindo uso do WHERE, enquanto DROP TABLE remove a
+tabela inteira (estrutura e dados) do banco.
+( ) C) Ambos fazem exatamente a mesma coisa, são apenas sinônimos.
+( ) D) DELETE só funciona em tabelas vazias, DROP TABLE funciona em tabelas cheias.
+
+9. Quando queremos buscar dados baseados em um padrão de texto parcial (por exemplo, todos
+os nomes que começam com a letra 'A'), qual operador usamos na cláusula WHERE?
+( ) A) LIKE
+( ) B) MATCH
+( ) C) EQUALS
+( ) D) SIMILAR
+
+10. O que significa a sigla SGBD (ou DBMS em inglês), que se refere a softwares como MySQL,
+PostgreSQL e SQL Server?
+( ) A) Sistema Geral de Buscas Diretas.
+( ) B) Sistema Gerenciador de Banco de Dados.
+( ) C) Serviço Global de Backups Diários.
+( ) D) Software de Gravação Básica de Dados.
+
+11. Na terminologia de bancos de dados relacionais, uma 'Linha' de uma tabela também é
+chamada frequentemente pelo qual outro termo?
+( ) A) Atributo
+( ) B) Domínio
+( ) C) Registro (ou Tupla)
+( ) D) Chave Estrangeira
+
+Página 3 de 6
+
+12. Da mesma forma, as 'Colunas' de uma tabela que representam as características dos dados
+(como Nome, Idade, Endereço) são frequentemente chamadas de:
+( ) A) Arquivos
+( ) B) Atributos
+( ) C) Tuplas
+( ) D) Índices
+
+13. Qual função SQL nativa é usada para CONTAR o número total de linhas (registros) retornadas
+por uma consulta?
+( ) A) SUM()
+( ) B) TOTAL()
+( ) C) COUNT()
+( ) D) MAX()
+
+14. A palavra-chave 'AS' em uma instrução SQL (ex: SELECT nome AS cliente_nome) é usada
+com qual propósito?
+( ) A) Criar um Alias (um apelido temporário) para uma coluna ou tabela na consulta.
+( ) B) Fazer uma junção matemática entre duas colunas.
+( ) C) Deletar a coluna indicada imediatamente.
+( ) D) Indicar o formato de data (American Standard) da coluna.
+
+15. Se quisermos retornar no máximo as primeiras 5 linhas de uma consulta muito grande, qual
+cláusula (comum no MySQL e PostgreSQL) usamos no final do SELECT?
+( ) A) MAX 5
+( ) B) LIMIT 5
+( ) C) STOP 5
+( ) D) END 5
+
+Página 4 de 6
+
+16. Muitas vezes precisamos que o ID numérico da nossa Tabela aumente sozinho cada vez que
+inserimos um novo dado (1, 2, 3, 4...). Qual é o conceito geral que implementa isso em Bancos
+Relacionais?
+( ) A) Foreign Key Automática
+( ) B) Auto-incremento (Auto Increment / Serial / Identity)
+( ) C) Loop Infinito de Dados
+( ) D) TRIGGER de exclusão
+
+17. Qual das alternativas mostra a sintaxe básica INCORRETA para atualizar um registro,
+causando um grande risco aos dados?
+( ) A) UPDATE Clientes SET nome = 'Carlos' WHERE id = 1;
+( ) B) UPDATE Clientes SET nome = 'Carlos';
+( ) C) UPDATE Clientes SET nome = 'Carlos' WHERE pais = 'Brasil';
+( ) D) UPDATE Produtos SET preco = preco * 2 WHERE id = 15;
+
+18. O operador 'IN' é frequentemente usado junto com a cláusula WHERE para:
+( ) A) Conectar a tabela atual a uma tabela Externa.
+( ) B) Verificar se um valor específico está dentro de uma lista de múltiplos valores pré-definida.
+( ) C) Checar se o banco de dados está operando no sistema operacional Windows.
+( ) D) Definir que o campo é de preenchimento obrigatório.
+
+19. Se quisermos descobrir qual foi o MAIOR salário gravado na tabela 'Funcionarios', qual
+função de agrupamento/matemática devemos usar?
+( ) A) TOP()
+( ) B) HIGH()
+( ) C) MAX()
+( ) D) BIGGEST()
+
+Página 5 de 6
+
+20. O que significa dizer que SQL é uma linguagem padrão, mas que possui 'dialetos' diferentes
+dependendo do SGBD (Sistema Gerenciador)?
+( ) A) Significa que o idioma inglês é o único aceito no banco.
+( ) B) Significa que os comandos básicos (SELECT, INSERT, UPDATE, DELETE) funcionam na maioria
+dos bancos, mas funções avançadas e tipos de dados podem ter sintaxes específicas para cada marca
+de SGBD.
+( ) C) Significa que não existe nenhum padrão e você deve reaprender tudo do zero ao trocar de
+banco.
+( ) D) Significa que o SQL muda de acordo com o sistema operacional (Windows vs Linux).
